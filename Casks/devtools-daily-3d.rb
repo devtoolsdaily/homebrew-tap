@@ -1,9 +1,9 @@
 cask "devtools-daily-3d" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "9dbe7ebd3b3ff68250f921645ee0808ff534bc39b34c8f873656a78f7d2139b5",
-         intel: "7b4c485e28e0ac317fb4c24e97d71a46bcb7b505988faa793286a39776f4a40b"
+  version "0.5.1"
+  sha256 arm:   "967ad7267918b43e8fed2d9cce5de694d7f9e4c5d8c6c5bd7e2d077b4280838d",
+         intel: "192361908b18bcf08bdfa2c748ff20d973880076d05394c5ce93406ebd37cf75"
 
   url "https://downloads-3d.monkeyskates.dev/3d/releases/macos-#{arch}/#{version}/DevTools_Daily_3D.dmg"
   name "DevTools Daily 3D"
